@@ -35,7 +35,6 @@ permalink: /en/links/
             </div>
         </div>
     </div>
-    
     <div class="col-lg-6">
         <div class="card mb-4">
             <div class="card-body">
@@ -65,7 +64,6 @@ permalink: /en/links/
         </div>
     </div>
 </div>
-
 <div class="row">
     <div class="col-12">
         <div class="card">

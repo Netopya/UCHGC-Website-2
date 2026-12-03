@@ -9,15 +9,17 @@ donationContent: |
 permalink: /en/
 ---
 
-## Current Community Projects
+## Homemade Varenyky
 
-### How can I help Ukraine?
+<img src="{{ '/images/IMG_20261202_084824.png' | url }}" class="img-fluid">
+
+## How can I help Ukraine?
 
 Make your donations:
 - [Catholic Near East Welfare Association](https://cnewa.org/ca/campaings/ukraine/)
 - [Canadian Red Cross](https://donate.redcross.ca/page/100227/donate/1)
 
-### Fundraising for roof replacement
+## Fundraising for roof replacement
 
 The roof of our church has reached its lifespan and needs to be urgently replaced. The cost is approximately $70,000, so we are asking for your help.
 
@@ -34,13 +36,13 @@ Please be generous. Our parish membership is very small but extremely important 
 
 Thank you.
 
-### Local Community Aid
+## Local Community Aid
 
 Holy Ghost parish strives to be an inclusive and welcoming church home for our parishioners and members of the Ukrainian Canadian community, including newly-arrived displaced people from Ukraine. We hold community events such as hayilky, carolling, and pysanka workshops. In 2022, we have helped approximately 1000 Ukrainian displaced people with clothing, household items, and gift cards for fresh grocery and pharmacy items. Your gift will help sustain this grassroots community work.
 
 [Donate Online](https://www.canadahelps.org/en/charities/ukrainian-catholic-holy-ghost-church/campaign/local-community-aid/)
 
-### The Order of Prayer of the Domestic Church on Ascension
+## The Order of Prayer of the Domestic Church on Ascension
 
 <div class="mt-3 mb-4">
 <a href="{{ '/documents/МОЛИТОВНИЙ ЧИН ДОМАШНЬОЇ ЦЕРКВИ НА ВОЗНЕСІННЯ.pdf' | url }}" class="btn btn-outline-primary">
@@ -48,7 +50,7 @@ Holy Ghost parish strives to be an inclusive and welcoming church home for our p
 </a>
 </div>
 
-### The Order of Prayer of the Domestic Church: A Prayer to Christ the Saviour
+## The Order of Prayer of the Domestic Church: A Prayer to Christ the Saviour
 
 <div class="mt-3 mb-4">
 <a href="{{ '/documents/2020 Order of Prayer A MOLEBEN TO CHRIST THE SAVIOUR.pdf' | url }}" class="btn btn-outline-primary">
@@ -56,7 +58,7 @@ Holy Ghost parish strives to be an inclusive and welcoming church home for our p
 </a>
 </div>
 
-### The Order of Prayer of the Domestic Church: The Third Hour on Pentecost Sunday
+## The Order of Prayer of the Domestic Church: The Third Hour on Pentecost Sunday
 
 <div class="mt-3 mb-4">
 <a href="{{ '/documents/2020 Order of Prayer of the Domestic Church - THE THIRD HOUR ON PENTECOST SUNDAY.pdf' | url }}" class="btn btn-outline-primary">
@@ -64,7 +66,7 @@ Holy Ghost parish strives to be an inclusive and welcoming church home for our p
 </a>
 </div>
 
-### Prayer of Pope Francis
+## Prayer of Pope Francis
 
 O Mary, you shine continuously on our journey as a sign of salvation and hope.
 We entrust ourselves to you, Health of the Sick. At the foot of the Cross you participated in Jesus' pain, with steadfast faith. You, Salvation of the human race, know what we need.

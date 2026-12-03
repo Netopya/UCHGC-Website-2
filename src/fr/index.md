@@ -9,15 +9,17 @@ donationContent: |
 permalink: /fr/
 ---
 
-## Projets communautaires actuels
+## Varenyky faits maison
 
-### Comment puis-je aider l'Ukraine?
+<img src="{{ '/images/IMG_20261202_084824.png' | url }}" class="img-fluid">
+
+## Comment puis-je aider l'Ukraine?
 
 Faites vos dons:
 - [Association catholique pour le Proche-Orient](https://cnewa.org/ca/campaings/ukraine/)
 - [Croix-Rouge canadienne](https://donate.redcross.ca/page/100227/donate/1)
 
-### Collecte de fonds pour le remplacement du toit
+## Collecte de fonds pour le remplacement du toit
 
 Le toit de notre église a atteint sa durée de vie et doit être remplacé de toute urgence. Le coût est astronomique, environ 70 000 dollars, et nous demandons donc votre aide.
 
@@ -34,13 +36,13 @@ Soyez généreux. Les membres de notre paroisse sont très peu nombreux mais ext
 
 Merci.
 
-### Aide communautaire locale
+## Aide communautaire locale
 
 La paroisse Saint Esprit s'efforce d'être une église inclusive et accueillante pour ses paroissiens et les membres de la communauté ukrainienne canadienne, y compris les personnes déplacées nouvellement arrivées d'Ukraine. Nous organisons des événements communautaires tels que des hayilky, des chants de Noël et des ateliers de pysanka. En 2022, nous avons aidé environ 1000 personnes déplacées ukrainiennes en leur fournissant des vêtements, des articles ménagers et des cartes-cadeaux pour des produits d'épicerie et de pharmacie. Votre don contribuera à soutenir ce travail communautaire de base.
 
 [Faire un don en ligne](https://www.canadahelps.org/fr/organismesdebienfaisance/ukrainian-catholic-holy-ghost-church/campaign/local-community-aid/)
 
-### L'Ordre de prière de l'Église domestique à l'Ascension
+## L'Ordre de prière de l'Église domestique à l'Ascension
 
 <div class="mt-3 mb-4">
 <a href="{{ '/documents/МОЛИТОВНИЙ ЧИН ДОМАШНЬОЇ ЦЕРКВИ НА ВОЗНЕСІННЯ.pdf' | url }}" class="btn btn-outline-primary">
@@ -48,7 +50,7 @@ La paroisse Saint Esprit s'efforce d'être une église inclusive et accueillante
 </a>
 </div>
 
-### L'Ordre de prière de l'Église domestique: une prière au Christ Sauveur
+## L'Ordre de prière de l'Église domestique: une prière au Christ Sauveur
 
 <div class="mt-3 mb-4">
 <a href="{{ '/documents/2020 Order of Prayer A MOLEBEN TO CHRIST THE SAVIOUR.pdf' | url }}" class="btn btn-outline-primary">
@@ -57,7 +59,7 @@ La paroisse Saint Esprit s'efforce d'être une église inclusive et accueillante
 </div>
 
 
-### L'ordre de prière de l'Église domestique: la troisième heure le dimanche de la Pentecôte
+## L'ordre de prière de l'Église domestique: la troisième heure le dimanche de la Pentecôte
 
 <div class="mt-3 mb-4">
 <a href="{{ '/documents/2020 Order of Prayer of the Domestic Church - THE THIRD HOUR ON PENTECOST SUNDAY.pdf' | url }}" class="btn btn-outline-primary">
@@ -65,7 +67,7 @@ La paroisse Saint Esprit s'efforce d'être une église inclusive et accueillante
 </a>
 </div>
 
-### Prayer of Pope Francis
+## Prayer of Pope Francis
 
 O Mary, you shine continuously on our journey as a sign of salvation and hope.
 We entrust ourselves to you, Health of the Sick. At the foot of the Cross you participated in Jesus' pain, with steadfast faith. You, Salvation of the human race, know what we need.
