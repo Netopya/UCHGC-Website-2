@@ -11,7 +11,7 @@ permalink: /fr/
 
 ## Varenyky faits maison
 
-<img src="{{ '/images/IMG_20261202_084824.png' | url }}" class="img-fluid">
+<img src="{{ '/images/IMG_20261202_084824.png' | url }}" class="img-fluid mx-auto d-block">
 
 ## Comment puis-je aider l'Ukraine?
 

@@ -11,7 +11,7 @@ permalink: /en/
 
 ## Homemade Varenyky
 
-<img src="{{ '/images/IMG_20261202_084824.png' | url }}" class="img-fluid">
+<img src="{{ '/images/IMG_20261202_084824.png' | url }}" class="img-fluid mx-auto d-block">
 
 ## How can I help Ukraine?
 

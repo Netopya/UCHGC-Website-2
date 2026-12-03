@@ -11,7 +11,7 @@ permalink: /uk/
 
 ## Домашні вареники
 
-<img src="{{ '/images/IMG_20261202_084846.png' | url }}" class="img-fluid">
+<img src="{{ '/images/IMG_20261202_084846.png' | url }}" class="img-fluid mx-auto d-block">
 
 ## Як я можу допомогти Україні?
 
